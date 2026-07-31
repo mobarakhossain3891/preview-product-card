@@ -1,0 +1,84 @@
+.main-body{
+    height: auto;
+    width: auto;
+    background: hsl(30, 38%, 92%);
+    
+    
+}
+@media only screen and (max-width: 600px) {
+  .main-body{
+    width: 375px;
+    align-content: center;
+  }
+  
+}
+@media only screen and (min-width: 600px){
+  .main-container{
+   display: flex; 
+   border-radius: 20px;
+  }
+}
+.main-container{
+    width: 540px;
+    height: auto;
+    background: hsl(30, 38%, 92%);
+    position: relative;
+    left: 30px;
+    top: 40px;
+    
+}
+.container-slide{
+    background: hsl(0, 0%, 100%);
+    height:400px; 
+    width:270px;
+    
+}
+.main-image{
+
+    height: 400px;
+    width: 270px;
+
+}
+.slide-name{
+    font-size: 14px;
+   color: hsl(228, 12%, 48%);
+   padding: 10px;
+   margin-top: 20px;
+}
+.slide-main{
+    font-weight: 900;
+   font-size: 32px;
+   padding-left: 40px;
+   padding-right: 40px;
+   margin-top: 10px;
+   margin-bottom: 10px;
+   text-align: justify;
+}
+.slide-contain{
+    font-size: 14px;
+    color: hsl(228, 12%, 48%);
+    padding: 30px;
+    text-align: justify;
+    
+}
+.button{
+    font-size: 18px;
+    padding: 10px 40px;
+    background-color: hsl(158, 36%, 37%);
+    border-radius: 5px;
+}
+.contain-price{
+    font-size: 28px;
+    color: hsl(158, 36%, 37%);
+    margin: 10px;
+}
+.contain-old-price{
+    font-size: 15px;
+    color: hsl(228, 12%, 48%);
+    text-decoration-line: line-through;
+    text-decoration-color: hsl(228, 12%, 48%);
+}
+
+.button:hover{
+    background: green;
+}
